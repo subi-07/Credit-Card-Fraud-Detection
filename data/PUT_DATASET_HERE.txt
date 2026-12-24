@@ -1,0 +1,1 @@
+Download creditcard.csv from the Kaggle dataset linked in the README and place it in this folder. Do not upload the dataset to GitHub unless its licence permits it.
